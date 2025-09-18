@@ -1,5 +1,5 @@
 # web_scraping
-
+<pre>
 let precos = document.querySelectorAll(".price");
 let soma = 0;
 let quantidade = 0;
@@ -26,6 +26,8 @@ console.log("Média: R$" + media.toFixed(2));
 
 console.log("Mais caro: R$" +maiorPreco.toFixed(2));
  Mais caro: R$99.00
+
+  </pre>  
 
 
  http://capitaesgastronomia.com.br/ site
